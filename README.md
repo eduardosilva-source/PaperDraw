@@ -156,16 +156,19 @@ All preferences are stored as plain text and can be edited directly.
 
 ## Citation
 
-The supplied reference figure comes from the TrustGen project, an outstanding and comprehensive study of the trustworthiness of generative foundation models. Its Figure 1 sets a high standard in content, colour, layout and typography. The figure is included under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), which permits use and redistribution with attribution. The project is presented in the following paper:
+The supplied reference figure comes from the TrustGen project, an outstanding and comprehensive study of the trustworthiness of generative foundation models. Its system overview sets a high standard in content, colour, layout and typography. This overview (Figure 5 of the paper below) is the supplied figure, included under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), which permits use and redistribution with attribution. The project is presented in the following paper:
 
-> Yue Huang, Chujie Gao, Siyuan Wu, et al. **On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective.** *arXiv:2502.14296*, 2025. [[arXiv]](https://arxiv.org/abs/2502.14296)
+> Yue Huang, Chujie Gao, Siyuan Wu, et al. **On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective.** *arXiv:2502.14296*, 2026. [[arXiv]](https://arxiv.org/abs/2502.14296)
 
 ```bibtex
-@article{huang2025trustworthiness,
-  title   = {On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective},
-  author  = {Huang, Yue and Gao, Chujie and Wu, Siyuan and Wang, Haoran and Wang, Xiangqi and Zhou, Yujun and Wang, Yanbo and Ye, Jiayi and Shi, Jiawen and Zhang, Qihui and others},
-  journal = {arXiv preprint arXiv:2502.14296},
-  year    = {2025}
+@misc{huang2026trustworthinessgenerativefoundationmodels,
+  title={On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective},
+  author={Yue Huang and Chujie Gao and Siyuan Wu and Haoran Wang and Xiangqi Wang and Yujun Zhou and Yanbo Wang and Jiayi Ye and Jiawen Shi and Qihui Zhang and Yuchen Ma and Yuan Li and Han Bao and Zhaoyi Liu and Tianrui Guan and Xiaonan Luo and Dongping Chen and Zixiang Xu and Ruoxi Chen and Kehan Guo and Andy Zou and Bryan Hooi Kuen-Yew and Caiming Xiong and Elias Stengel-Eskin and Hongyang Zhang and Hongzhi Yin and Huan Zhang and Huaxiu Yao and Jaehong Yoon and Jieyu Zhang and Kai Shu and Kaijie Zhu and Ranjay Krishna and Swabha Swayamdipta and Taiwei Shi and Weijia Shi and Xiang Li and Yiwei Li and Yuexing Hao and Zhihao Jia and Zhize Li and Xiuying Chen and Zhengzhong Tu and Xiyang Hu and Tianyi Zhou and Jieyu Zhao and Lichao Sun and Furong Huang and Or Cohen Sasson and Prasanna Sattigeri and Anka Reuel and Max Lamparth and Yue Zhao and Nouha Dziri and Yu Su and Huan Sun and Heng Ji and Chaowei Xiao and Mohit Bansal and Nitesh V. Chawla and Jian Pei and Jianfeng Gao and Michael Backes and Philip S. Yu and Neil Zhenqiang Gong and Pin-Yu Chen and Bo Li and Dawn Song and Xiangliang Zhang},
+  year={2026},
+  eprint={2502.14296},
+  archivePrefix={arXiv},
+  primaryClass={cs.CY},
+  url={https://arxiv.org/abs/2502.14296},
 }
 ```
 

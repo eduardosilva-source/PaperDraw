@@ -12,4 +12,4 @@ Figures from published papers are protected by their licences. Check them before
 
 | file | source | licence |
 |---|---|---|
-| `trustgen-f1.png` | Figure 1 of Y. Huang et al., [TrustGen: A Platform of Dynamic Benchmarking on the Trustworthiness of Generative Foundation Models](https://openreview.net/forum?id=Fcf5fLmaeG), ICLR 2026; cut out of page 4, otherwise unchanged | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `trustgen-f1.png` | The system overview of TrustGen by Y. Huang et al.: Figure 5 of [On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective](https://arxiv.org/abs/2502.14296), arXiv:2502.14296, 2026, and Figure 1 of [TrustGen: A Platform of Dynamic Benchmarking on the Trustworthiness of Generative Foundation Models](https://openreview.net/forum?id=Fcf5fLmaeG), ICLR 2026. Cut out of page 4 of the latter, otherwise unchanged | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |

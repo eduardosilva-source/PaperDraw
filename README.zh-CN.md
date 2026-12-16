@@ -156,16 +156,19 @@ git clone https://github.com/xzx34/PaperDraw
 
 ## 引用
 
-仓库附带的参考图来自 TrustGen 项目。该项目对生成式基础模型的可信度进行了系统而全面的研究，工作非常出色，其首图在内容、配色、排版和字体上都达到了很高的水准。图片依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 协议收录，该协议允许在注明出处的前提下使用和转载。对应的论文为：
+仓库附带的参考图来自 TrustGen 项目。该项目对生成式基础模型的可信度进行了系统而全面的研究，工作非常出色，系统总览图在内容、配色、排版和字体上都达到了很高的水准。参考图即这张总览图（下列论文的图 5），依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 协议收录，该协议允许在注明出处的前提下使用和转载。对应的论文为：
 
-> Yue Huang, Chujie Gao, Siyuan Wu, et al. **On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective.** *arXiv:2502.14296*, 2025. [[arXiv]](https://arxiv.org/abs/2502.14296)
+> Yue Huang, Chujie Gao, Siyuan Wu, et al. **On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective.** *arXiv:2502.14296*, 2026. [[arXiv]](https://arxiv.org/abs/2502.14296)
 
 ```bibtex
-@article{huang2025trustworthiness,
-  title   = {On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective},
-  author  = {Huang, Yue and Gao, Chujie and Wu, Siyuan and Wang, Haoran and Wang, Xiangqi and Zhou, Yujun and Wang, Yanbo and Ye, Jiayi and Shi, Jiawen and Zhang, Qihui and others},
-  journal = {arXiv preprint arXiv:2502.14296},
-  year    = {2025}
+@misc{huang2026trustworthinessgenerativefoundationmodels,
+  title={On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective},
+  author={Yue Huang and Chujie Gao and Siyuan Wu and Haoran Wang and Xiangqi Wang and Yujun Zhou and Yanbo Wang and Jiayi Ye and Jiawen Shi and Qihui Zhang and Yuchen Ma and Yuan Li and Han Bao and Zhaoyi Liu and Tianrui Guan and Xiaonan Luo and Dongping Chen and Zixiang Xu and Ruoxi Chen and Kehan Guo and Andy Zou and Bryan Hooi Kuen-Yew and Caiming Xiong and Elias Stengel-Eskin and Hongyang Zhang and Hongzhi Yin and Huan Zhang and Huaxiu Yao and Jaehong Yoon and Jieyu Zhang and Kai Shu and Kaijie Zhu and Ranjay Krishna and Swabha Swayamdipta and Taiwei Shi and Weijia Shi and Xiang Li and Yiwei Li and Yuexing Hao and Zhihao Jia and Zhize Li and Xiuying Chen and Zhengzhong Tu and Xiyang Hu and Tianyi Zhou and Jieyu Zhao and Lichao Sun and Furong Huang and Or Cohen Sasson and Prasanna Sattigeri and Anka Reuel and Max Lamparth and Yue Zhao and Nouha Dziri and Yu Su and Huan Sun and Heng Ji and Chaowei Xiao and Mohit Bansal and Nitesh V. Chawla and Jian Pei and Jianfeng Gao and Michael Backes and Philip S. Yu and Neil Zhenqiang Gong and Pin-Yu Chen and Bo Li and Dawn Song and Xiangliang Zhang},
+  year={2026},
+  eprint={2502.14296},
+  archivePrefix={arXiv},
+  primaryClass={cs.CY},
+  url={https://arxiv.org/abs/2502.14296},
 }
 ```
 
