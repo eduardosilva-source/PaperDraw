@@ -3,7 +3,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
     <img src="docs/logo-light.svg" height="72" alt="PaperDraw">
   </picture>
-  <p><strong>Several models draw independently. A human picks.</strong></p>
   <p>
   <a href="LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/License-Apache_2.0-b8472f?style=flat-square&labelColor=2b2f36"></a>
   <a href="requirements.txt"><img alt="Python: 3.10+" src="https://img.shields.io/badge/Python-3.10+-1f5561?style=flat-square&labelColor=2b2f36"></a>
@@ -157,7 +156,7 @@ All preferences are stored as plain text and can be edited directly.
 
 ## Citation
 
-The supplied reference figure comes from the TrustGen project, presented in the following paper:
+The supplied reference figure comes from the TrustGen project, an outstanding and comprehensive study of the trustworthiness of generative foundation models. Its Figure 1 sets a high standard in content, colour, layout and typography. The figure is included under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), which permits use and redistribution with attribution. The project is presented in the following paper:
 
 > Yue Huang, Chujie Gao, Siyuan Wu, et al. **On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective.** *arXiv:2502.14296*, 2025. [[arXiv]](https://arxiv.org/abs/2502.14296)
 

@@ -3,7 +3,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
     <img src="docs/logo-light.svg" height="72" alt="PaperDraw">
   </picture>
-  <p><strong>多个模型独立绘制，人类从中选定</strong></p>
   <p>
   <a href="LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/License-Apache_2.0-b8472f?style=flat-square&labelColor=2b2f36"></a>
   <a href="requirements.txt"><img alt="Python: 3.10+" src="https://img.shields.io/badge/Python-3.10+-1f5561?style=flat-square&labelColor=2b2f36"></a>
@@ -157,7 +156,7 @@ git clone https://github.com/xzx34/PaperDraw
 
 ## 引用
 
-仓库附带的参考图来自 TrustGen 项目，对应的论文为：
+仓库附带的参考图来自 TrustGen 项目。该项目对生成式基础模型的可信度进行了系统而全面的研究，工作非常出色，其首图在内容、配色、排版和字体上都达到了很高的水准。图片依据 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 协议收录，该协议允许在注明出处的前提下使用和转载。对应的论文为：
 
 > Yue Huang, Chujie Gao, Siyuan Wu, et al. **On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective.** *arXiv:2502.14296*, 2025. [[arXiv]](https://arxiv.org/abs/2502.14296)
 
