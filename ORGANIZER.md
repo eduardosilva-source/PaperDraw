@@ -84,7 +84,7 @@ The answer is `prepare-1.md` beside the brief. The same command with the next br
 $PY scripts/round.py draw $S 4
 ```
 
-Each of the four artists receives a different reference figure as its main reference; the script assigns them. The artists of Figure 1 read the complete body of the paper; the scripts withhold the appendix, and you do not supply it. If an existing Figure 1
+Each artist receives a reference figure as its main reference; if the pool holds several, the script assigns them in turn. The artists of Figure 1 read the complete body of the paper; the scripts withhold the appendix, and you do not supply it. If an existing Figure 1
 is to be redrawn, `draw $S 4 --carry FOLDER` lets two of the four carry on the existing picture; FOLDER holds its `picture.png` and source.
 
 ### 3. Show

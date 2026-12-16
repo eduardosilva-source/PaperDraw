@@ -15,8 +15,8 @@ When finished, reply in at most five lines: what the display shows and how it is
 
 # First figure
 
-Draw a new Figure 1 according to the instructions below. Your main reference is `pool/$reference`; the other figures in `pool/` are supplementary.
-Other artists draw the same figure independently. Files in `records/` are material to choose from; no example there is prescribed, and the figure need
+Draw a new Figure 1 according to the instructions below. Your main reference is `pool/$reference`; other figures in `pool/`, if there are any, are supplementary.
+Other artists draw the same figure independently, some of them from the same reference. Learn its level and its technique; composition, colours and typefaces are your own choice. Files in `records/` are material to choose from; no example there is prescribed, and the figure need
 not be built around an example. Read the paper, decide what the figure shows, write that into `plan.md` in at most five sentences, then draw. Say in your reply
 what you adopted from your main reference.
 

@@ -188,10 +188,9 @@ def typefaces(conf):
 def main_references(studio, conf, count):
     """A main reference for each new artist: those used least in this studio, in the order of the guide's table."""
     guide = conf["guide"].read_text()
-    pool = re.findall(r"^\| `([^`]+\.png)`", guide, re.M)
-    missing = [n for n in pool if not (conf["pool"] / n).exists()]
-    if missing:
-        sys.exit("Reference figures are missing: " + ", ".join(missing) + ". Run scripts/references.py.")
+    pool = sorted((p.name for p in conf["pool"].glob("*.png")), key=lambda n: (guide.find(n) if n in guide else len(guide), n))
+    if not pool:
+        sys.exit(f"Put at least one reference figure into {conf['pool']}.")
     used = [p.read_text().strip() for p in studio.glob("*/reference")]
     for _ in range(count):
         used.append(min(pool, key=used.count))

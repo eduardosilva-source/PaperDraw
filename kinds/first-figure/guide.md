@@ -40,9 +40,6 @@ Learn from their strengths, observe the last column in your own figure, and do n
 | file in `pool/` | typefaces | strengths | in your own figure |
 |---|---|---|---|
 | `trustgen-f1.png` | Roboto Serif | Content, colour, layout and typography are all outstanding | Keep icons smaller and plainer |
-| `skillgen-f1.png` | Lexend, Avenir Heavy | Typography, colour, style, flat layout and overall presentation are all very good | Use the corners fully; keep icons plain |
-| `personagym-f1.png` | Times New Roman | The overall effect is excellent; colour, layout and typography are all pleasant | Use fewer and more restrained icons |
-| `narragym-f1.png` | Optima | The flat layout and the colours are pleasant; the content is rich and clear | Use fewer and more restrained icons |
 
 ## Completion
 

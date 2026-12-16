@@ -10,10 +10,8 @@ It runs on macOS and Linux, and on Windows inside WSL.
 ```bash
 cd /path/to/PaperDraw
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/python scripts/references.py
 ```
 
-- `references.py` fetches two reference figures from arXiv that cannot be distributed here. If arXiv cannot be reached, try again later; the harness refuses to draw Figure 1 without them.
 - Chrome or Chromium prints the figures. If it is not found by itself, set `CHROME` to its path.
 - `tectonic` or `latexmk` prints tables and shows figures on their page.
 
@@ -73,7 +71,11 @@ a session in a file.
 Every installed family must show `yes` throughout: it writes a file, sees a picture, continues a conversation and, if `PRINTS` is set, prints a page. If `prints` fails because its sandbox starts no browser, set `PRINTS = False`; a printer outside
 then watches its folder. Do not go on while anything else says `NO`.
 
-## 4. Make it known
+## 4. Reference figures
+
+`kinds/first-figure/pool/` holds one reference figure for Figure 1. Ask the user whether they want to add figures they admire or replace it; `README.md` in that folder says how. The harness also works with the one supplied.
+
+## 5. Make it known
 
 Link the folder into the skills folder of the user's agent, for example `~/.claude/skills/paperdraw` or `~/.codex/skills/paperdraw`. Tell the user in a few sentences which models are connected, whether they are billed by use, and that a Figure 1 takes
 four long conversations.
