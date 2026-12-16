@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.DS_Store
+
+interface/installed.py
+kinds/first-figure/pool/skillgen-f1.png
+kinds/first-figure/pool/personagym-f1.png
