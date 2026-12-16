@@ -30,7 +30,7 @@ the answer with its date in `figures/README.md` and do not ask again. The permis
 Put these lines before every command below; your shell may not keep variables between calls.
 
 ```bash
-cd /path/to/FigAtelier
+cd /path/to/PaperDraw
 PY=.venv/bin/python
 P=/absolute/path/to/paper     # holds manuscript/ (the LaTeX source) and figures/ (created by you)
 S=$P/figures/fig1             # a studio: the folder of one display

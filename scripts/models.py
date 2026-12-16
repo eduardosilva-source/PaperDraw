@@ -23,7 +23,7 @@ except ModuleNotFoundError as e:
     sys.exit(f"The interface to the models is not installed ({e}). Follow INSTALL.md.")
 NAMES = list(FAMILIES)
 PYTHON = sys.executable
-SLOTS = pathlib.Path(tempfile.gettempdir()) / "figatelier"
+SLOTS = pathlib.Path(tempfile.gettempdir()) / "paperdraw"
 BLOCKED = re.compile(r"usage limit|hit your [\w -]*limit|[\w-]+ limit reached|out of (?:credits|usage)|/login|log in|logged (?:in|out)|sign in|unauthori[sz]ed|"
                      r"authenticat|token (?:has )?expired|invalid api key|insufficient_quota|credit balance", re.I)
 

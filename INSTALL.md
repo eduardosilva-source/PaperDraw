@@ -8,7 +8,7 @@ It runs on macOS and Linux, and on Windows inside WSL.
 ## 1. Programs
 
 ```bash
-cd /path/to/FigAtelier
+cd /path/to/PaperDraw
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python scripts/references.py
 ```
@@ -75,5 +75,5 @@ then watches its folder. Do not go on while anything else says `NO`.
 
 ## 4. Make it known
 
-Link the folder into the skills folder of the user's agent, for example `~/.claude/skills/figatelier` or `~/.codex/skills/figatelier`. Tell the user in a few sentences which models are connected, whether they are billed by use, and that a Figure 1 takes
+Link the folder into the skills folder of the user's agent, for example `~/.claude/skills/paperdraw` or `~/.codex/skills/paperdraw`. Tell the user in a few sentences which models are connected, whether they are billed by use, and that a Figure 1 takes
 four long conversations.

@@ -1,9 +1,9 @@
-# FigAtelier
+# PaperDraw
 
 **Several model artists draw the figure. You pick one by eye.**
 
-Ask one model for the Figure 1 of your paper and you get a tidy picture that looks machine-made. Ask it to improve the picture and it polishes the same composition. FigAtelier works like an
-atelier: several artists at work, one eye that chooses. It runs with your own coding agent and your own models.
+Ask one model for the Figure 1 of your paper and you get a tidy picture that looks machine-made. Ask it to improve the picture and it polishes the same composition. PaperDraw organizes
+the work differently, with your own coding agent and your own models:
 
 1. **Four artists draw in parallel.** Each reads your paper and studies another reference figure. None sees the others' work.
 2. **You pick one**, side by side, without reading a plan or a report.
@@ -21,12 +21,12 @@ It covers Figure 1, experiment figures, tables and the appendix. Figures are dra
 ## Install
 
 ```bash
-git clone https://github.com/xzx34/FigAtelier
+git clone https://github.com/xzx34/PaperDraw
 ```
 
 Then tell your coding agent (Claude Code, Codex or similar):
 
-> Install the harness in FigAtelier: read INSTALL.md and follow it.
+> Install the harness in PaperDraw: read INSTALL.md and follow it.
 
 The procedure and the instructions are fixed. What your agent does is connect them to the models you have: it writes one small file that says how a model is called on your machine, and tests it. Interfaces for **Claude Code** and
 **Codex** are included, each on a subscription or an API key; for other models the agent writes one of the same shape.
@@ -35,7 +35,7 @@ You need Python 3.10 or later, Chrome or Chromium, and `tectonic` or `latexmk`, 
 
 ## Use
 
-> Use FigAtelier. Draw Figure 1 for my paper in /path/to/paper.
+> Use PaperDraw. Draw Figure 1 for my paper in /path/to/paper.
 
 Give it a real paper. The artists take everything they draw from the text and the data; a thin draft gives a thin figure. Four artists that look at their own pictures and revise them use many tokens, so consider this before you
 run it on a paid API.

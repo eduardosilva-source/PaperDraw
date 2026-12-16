@@ -4,7 +4,7 @@
 prescribes no appearance. Any other method is equally acceptable.
 
 ```python
-import sys; sys.path.insert(0, "/path/to/FigAtelier/scripts")
+import sys; sys.path.insert(0, "/path/to/PaperDraw/scripts")
 import figkit as K
 K.use(width=487.82, kinds={"a": ("o", K.BLUE, "Decision models"), "b": ("s", K.ORANGE, "Backbones")},   # marks and their names in the key
       faces={"reg": "fonts/X-Regular.ttf", "bold": "fonts/X-Bold.ttf"})                                 # default: Lexend
