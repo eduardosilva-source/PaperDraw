@@ -29,7 +29,7 @@ your own.
 # Table
 
 Produce a new table according to the instructions below. `display-plan.md` covers all displays of the main text. For yours it states the conclusion, the data, the size and the palette.
-The structure is your own. Study the references in `pool/` before you begin.
+The structure is your own.
 
 # Appendix
 
